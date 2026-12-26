@@ -1,0 +1,9 @@
+.env
+config/config.php
+config/secrets.php
+*.log
+.DS_Store
+Thumbs.db
+vendor/
+scripts/seed_admin.php
+scripts/seed_admin.php

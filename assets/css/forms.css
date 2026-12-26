@@ -1,0 +1,261 @@
+
+/* =========================================
+   ADD EMPLOYEE FORM
+========================================= */
+
+.employee-form-section {
+    background: #FFFFFF;
+    border: 1px solid #EAE3E6;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 3px 12px rgba(60, 20, 35, 0.04);
+    max-width: 900px;
+}
+
+.employee-form-heading {
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #EAE3E6;
+}
+
+.employee-form-heading h2 {
+    color: #741C35;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.employee-form-heading p {
+    color: #858085;
+    font-size: 12px;
+}
+
+.employee-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DED5D9;
+    border-radius: 5px;
+    outline: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    background: #FFFFFF;
+    color: #333333;
+}
+
+.form-group input:focus {
+    border-color: #741C35;
+    box-shadow: 0 0 0 3px rgba(116, 28, 53, 0.08);
+}
+
+.form-group small {
+    color: #858085;
+    font-size: 10px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 20px;
+    border-top: 1px solid #EAE3E6;
+}
+
+.cancel-button,
+.save-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 18px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.cancel-button {
+    background: #F7EEF1;
+    color: #741C35;
+    border: 1px solid #EADCE1;
+}
+
+.save-button {
+    background: #741C35;
+    color: #FFFFFF;
+    border: none;
+}
+
+.cancel-button:hover {
+    background: #EDE0E5;
+}
+
+.save-button:hover {
+    background: #590F2B;
+}
+
+.form-alert {
+    padding: 14px 16px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+.error-alert {
+    background: #FCE8EA;
+    color: #A32C42;
+    border: 1px solid #F1C9D0;
+}
+
+.form-alert ul {
+    margin: 8px 0 0 20px;
+}
+
+.form-alert li {
+    margin-bottom: 5px;
+}
+
+@media (max-width: 650px) {
+    .form-row {
+        flex-direction: column;
+    }
+
+    .employee-form-section {
+        padding: 17px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .cancel-button,
+    .save-button {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   VEHICLE REGISTRATION FORM
+========================================= */
+
+.vehicle-form-container {
+    padding: 25px;
+}
+
+.vehicle-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.vehicle-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vehicle-form .form-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #333333;
+}
+
+.vehicle-form .form-group input,
+.vehicle-form .form-group select {
+    width: 100%;
+    height: 44px;
+    padding: 10px 13px;
+    border: 1px solid #DED5D9;
+    border-radius: 5px;
+    background: #FFFFFF;
+    color: #333333;
+    font-size: 13px;
+    outline: none;
+}
+
+.vehicle-form .form-group input:focus,
+.vehicle-form .form-group select:focus {
+    border-color: #741C35;
+    box-shadow: 0 0 0 3px rgba(116, 28, 53, 0.08);
+}
+
+.vehicle-form .form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding-top: 20px;
+    margin-top: 5px;
+    border-top: 1px solid #EAE3E6;
+}
+
+.vehicle-form .cancel-button,
+.vehicle-form .save-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.vehicle-form .cancel-button {
+    background: #F7EEF1;
+    color: #741C35;
+    border: 1px solid #EADCE1;
+}
+
+.vehicle-form .save-button {
+    background: #741C35;
+    color: #FFFFFF;
+    border: 1px solid #741C35;
+}
+
+.vehicle-form .save-button:hover {
+    background: #590F2B;
+}
+
+.vehicle-form .cancel-button:hover {
+    background: #EEDFE4;
+}
+
+@media (max-width: 650px) {
+    .vehicle-form {
+        grid-template-columns: 1fr;
+    }
+
+    .vehicle-form .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .vehicle-form .cancel-button,
+    .vehicle-form .save-button {
+        width: 100%;
+    }
+}
